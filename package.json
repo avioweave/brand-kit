@@ -1,0 +1,16 @@
+{
+  "name": "@avioweave/brand-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AvioWeave brand kit: icons, logos, colors, type and backgrounds.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "sharp": "^0.34.5"
+  }
+}

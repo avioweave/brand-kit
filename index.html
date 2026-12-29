@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AvioWeave brand kit</title>
+<meta name="description" content="The AvioWeave icon, logos, colors, type and backgrounds, with rules for using them.">
+<link rel="icon" href="icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="foundations/fonts.css">
+<link rel="stylesheet" href="foundations/tokens.css">
+<style>
+:root{--bg:var(--aw-midnight);--panel:#06203a;--line:#16385a;--text:var(--aw-white);--muted:var(--aw-mist);--accent:var(--aw-sky)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 var(--aw-font-family);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--aw-aqua);outline-offset:2px}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86em}
+pre{background:var(--aw-abyss);border:1px solid var(--line);border-radius:8px;padding:12px 14px;overflow-x:auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:10px 24px;background:rgba(1,11,25,.92);backdrop-filter:saturate(1.2);border-bottom:1px solid var(--line)}
+.bar .home{display:flex}
+.bar strong{font-weight:700;letter-spacing:.01em}
+.bar strong span{color:var(--accent)}
+.bar .sp{flex:1}
+.bar a.gh{color:var(--muted);font-size:.92rem}
+.wrap{display:grid;grid-template-columns:210px minmax(0,1fr);gap:40px;max-width:1240px;margin:0 auto;padding:0 24px}
+nav.toc{position:sticky;top:64px;align-self:start;padding:28px 0;font-size:.93rem}
+nav.toc a{display:block;padding:5px 0;color:var(--muted)}
+nav.toc a:hover{color:var(--text);text-decoration:none}
+main{padding:28px 0 80px;min-width:0}
+header.intro{padding:20px 0 28px;border-bottom:1px solid var(--line)}
+header.intro img{display:block;width:min(560px,100%);height:auto;margin:0 0 22px}
+h1{font-size:2.5rem;line-height:1.1;margin:0 0 10px;letter-spacing:-.01em}
+h2{font-size:1.75rem;line-height:1.2;margin:0 0 6px;letter-spacing:-.005em}
+h3{font-size:1.05rem;margin:28px 0 10px}
+section{padding:44px 0 8px;border-bottom:1px solid var(--line)}
+p{margin:0 0 12px;max-width:72ch;text-wrap:pretty}
+.lede{color:var(--muted);font-size:1.08rem}
+.muted{color:var(--muted)}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);vertical-align:middle}
+.tag.ok{border-color:#1e7d5a;color:#7fe0b8}
+.tag.draft{border-color:#8a6a2e;color:var(--aw-sun)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-weight:700;font-size:.95rem}
+.btn.primary{background:var(--aw-azure);border-color:var(--aw-azure);color:#fff}
+.btn:hover{text-decoration:none;border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:16px}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(380px,1fr))}
+figure{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+figure .art{display:flex;align-items:center;justify-content:center;aspect-ratio:2/1;padding:22px}
+figure .art img{max-width:100%;max-height:100%;height:auto}
+figure .art.dark{background:var(--aw-midnight)}
+figure .art.abyss{background:var(--aw-abyss)}
+figure .art.light{background:#fff}
+figure .art.photo{padding:0}
+figure .art.photo img{width:100%;height:100%;object-fit:cover;max-height:none}
+figure .art.check{background:repeating-conic-gradient(#1d3b57 0 25%,#15304a 0 50%) 0 0/20px 20px}
+figcaption{padding:10px 12px;font-size:.88rem;border-top:1px solid var(--line)}
+figcaption b{display:block;font-size:.93rem}
+figcaption .dl{display:flex;gap:12px;margin-top:4px}
+.iconrow{display:flex;align-items:flex-end;gap:22px;flex-wrap:wrap;margin:16px 0}
+.iconrow div{text-align:center;font-size:.8rem;color:var(--muted)}
+.iconrow img{display:block;margin:0 auto 6px}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:10px 0}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:700}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:16px}
+.sw{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+.sw button{display:block;width:100%;height:84px;border:0;cursor:pointer;position:relative}
+.sw button::after{content:attr(data-copied);position:absolute;right:8px;bottom:6px;font:700 .75rem var(--aw-font-family);color:#fff;text-shadow:0 1px 2px #000}
+.sw div{padding:9px 12px;font-size:.84rem}
+.sw b{font-size:.95rem}
+.sw code{color:var(--muted)}
+.dd{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:16px}
+.dd figure .art{aspect-ratio:auto;height:120px;overflow:hidden}
+.dd .yes figcaption b{color:#7fe0b8}
+.dd .no figcaption b{color:#ff9a8a}
+.space{display:inline-block;padding:29px;margin:12px 0;background:repeating-linear-gradient(45deg,rgba(0,190,242,.14) 0 6px,transparent 6px 12px);outline:1px dashed var(--accent)}
+.space img{display:block;width:480px;max-width:70vw;height:auto;background:var(--aw-midnight)}
+.spec{font-size:3.2rem;font-weight:700;line-height:1.1;letter-spacing:-.01em}
+.spec.r{font-weight:400}
+.scale div{display:flex;align-items:baseline;gap:18px;padding:8px 0;border-bottom:1px solid var(--line)}
+.scale span{flex:0 0 150px;color:var(--muted);font-size:.85rem}
+footer{padding:36px 0;color:var(--muted);font-size:.88rem}
+@media (max-width:860px){.wrap{grid-template-columns:1fr}nav.toc{display:none}h1{font-size:2rem}.bar{padding:10px 16px}.wrap{padding:0 16px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="home" href="https://avioweave.github.io/" title="AvioWeave: all libraries and apps"><img src="icons/avioweave-icon-rounded.svg" width="22" height="22" alt="AvioWeave"></a>
+  <strong>Avio<span>Weave</span> brand kit</strong>
+  <span class="tag draft">v0.1.0 draft</span>
+  <span class="sp"></span>
+  <a class="gh" href="https://github.com/avioweave/brand-kit">Source on GitHub</a>
+</div>
+<div class="wrap">
+<nav class="toc" aria-label="Sections">
+  <a href="#icon">Icon</a>
+  <a href="#logos">Logos</a>
+  <a href="#space">Clear space and size</a>
+  <a href="#dos">Do and don't</a>
+  <a href="#color">Color</a>
+  <a href="#type">Type</a>
+  <a href="#backgrounds">Backgrounds</a>
+  <a href="#social">Social previews</a>
+  <a href="#three-d">3D renders</a>
+  <a href="#use">Using the marks</a>
+</nav>
+<main>
+<header class="intro">
+  <img src="logos/svg/avioweave-lockup-reverse.svg" width="1230" height="200" alt="AvioWeave">
+  <h1>Brand kit</h1>
+  <p class="lede">The AvioWeave icon, logos, colors, type and backgrounds, with the rules for using them across the
+  <a href="https://avioweave.github.io/">AvioWeave family</a> of browser flight-sim libraries. Every file on this page
+  links straight to its download.</p>
+  <p class="muted">This is a draft (v0.1.0) waiting for Lewis's review. The icon is final and already in use everywhere;
+  the logo lockups, palette names and minimum sizes are proposals.</p>
+  <div class="btns">
+    <a class="btn primary" href="https://github.com/avioweave/brand-kit/archive/refs/tags/v0.1.0.zip">Download the kit (ZIP)</a>
+    <a class="btn" href="https://github.com/avioweave/brand-kit/releases/tag/v0.1.0">PDF guidelines and PSD templates</a>
+  </div>
+</header>
+
+<section id="icon">
+  <h2>Icon <span class="tag ok">final</span></h2>
+  <p>A jet climbing out of two woven ribbons, drawn by Lewis Moten. It is the favicon, the home link in every demo
+  and the start of every README. Use these files as they are: don't redraw, recolor or re-crop the icon.</p>
+  <div class="iconrow">
+    <div><img src="icons/avioweave-icon-rounded.svg" width="128" height="128" alt="AvioWeave icon, rounded">rounded</div>
+    <div><img src="icons/avioweave-icon.svg" width="128" height="128" alt="AvioWeave icon, square">square</div>
+    <div><img src="icons/avioweave-mark.svg" width="128" height="128" alt="AvioWeave mark without background">mark (dark backgrounds)</div>
+    <div><img src="icons/avioweave-icon-rounded.svg" width="48" height="48" alt="">48 px</div>
+    <div><img src="icons/avioweave-icon-rounded.svg" width="24" height="24" alt="">24 px</div>
+    <div><img src="icons/favicon-16.png" width="16" height="16" alt="">16 px</div>
+  </div>
+  <table>
+    <thead><tr><th>File</th><th>Use</th></tr></thead>
+    <tbody>
+      <tr><td><a href="icons/avioweave-icon-rounded.svg">avioweave-icon-rounded.svg</a></td><td>Headers and home links (20 to 32 px), README badges</td></tr>
+      <tr><td><a href="icons/avioweave-icon.svg">avioweave-icon.svg</a></td><td>Square tiles, cards, places that round the corners for you</td></tr>
+      <tr><td><a href="icons/avioweave-mark.svg">avioweave-mark.svg</a>, <a href="icons/avioweave-mark-512.png">PNG 512</a></td><td>Jet and ribbons only, on dark backgrounds</td></tr>
+      <tr><td><a href="icons/favicon.ico">favicon.ico</a> (16, 32, 48, 64), <a href="icons/favicon-16.png">favicon-16.png</a>, <a href="icons/favicon-32.png">favicon-32.png</a></td><td>Browser tabs</td></tr>
+      <tr><td><a href="icons/apple-touch-icon.png">apple-touch-icon.png</a> (180)</td><td>iOS home screen</td></tr>
+      <tr><td><a href="icons/icon-192.png">icon-192.png</a>, <a href="icons/icon-512.png">icon-512.png</a></td><td>Web app manifest</td></tr>
+      <tr><td><a href="icons/avioweave-topo-512.jpg">avioweave-topo-512.jpg</a></td><td>Profile picture with topographic lines (the GitHub organization avatar)</td></tr>
+      <tr><td><a href="icons/avioweave-bold-512-original.png">avioweave-bold-512-original.png</a></td><td>Lewis's original artwork the SVGs were traced from</td></tr>
+    </tbody>
+  </table>
+  <p>Demos copy the three favicon files next to their page (so forks and offline copies keep working) and link the
+  rounded icon to the home page:</p>
+<pre>&lt;link rel="icon" href="brand/favicon.ico" sizes="any"&gt;
+&lt;link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png"&gt;
+&lt;link rel="apple-touch-icon" href="brand/apple-touch-icon.png"&gt;
+
+&lt;a href="https://avioweave.github.io/" title="AvioWeave: all libraries and apps"&gt;
+  &lt;img src="brand/avioweave-icon-rounded.svg" width="22" height="22" alt="AvioWeave"&gt;&lt;/a&gt;</pre>
+  <p class="muted">The same files are published at <a href="https://avioweave.github.io/brand/">avioweave.github.io/brand/</a>,
+  which READMEs already link to. Those URLs stay where they are.</p>
+</section>
+
+<section id="logos">
+  <h2>Logos <span class="tag draft">proposed</span></h2>
+  <p>The wordmark is <b>AvioWeave</b>: one word, two capitals, set in Inter Bold and outlined, so it looks the same
+  everywhere without the font. "Weave" takes the accent color. <i>Reverse</i> files are for dark backgrounds,
+  <i>positive</i> for light ones; <i>ink</i> and <i>white</i> are one-color versions for print, embroidery or photos.</p>
+
+  <h3>Icon lockup (proposed primary)</h3>
+  <p>The icon beside the wordmark. It carries its own navy tile, so it works on any background.</p>
+  <div class="grid wide">
+    <figure><div class="art dark"><img src="logos/svg/avioweave-lockup-reverse.svg" alt="AvioWeave icon lockup, reverse" loading="lazy"></div>
+      <figcaption><b>Lockup, reverse</b>On dark<span class="dl"><a href="logos/svg/avioweave-lockup-reverse.svg">SVG</a><a href="logos/png/avioweave-lockup-reverse.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art light"><img src="logos/svg/avioweave-lockup-positive.svg" alt="AvioWeave icon lockup, positive" loading="lazy"></div>
+      <figcaption><b>Lockup, positive</b>On light<span class="dl"><a href="logos/svg/avioweave-lockup-positive.svg">SVG</a><a href="logos/png/avioweave-lockup-positive.png">PNG</a></span></figcaption></figure>
+  </div>
+
+  <h3>Wordmark</h3>
+  <div class="grid">
+    <figure><div class="art dark"><img src="logos/svg/avioweave-wordmark-reverse.svg" alt="AvioWeave wordmark, reverse" loading="lazy"></div>
+      <figcaption><b>Reverse</b><span class="dl"><a href="logos/svg/avioweave-wordmark-reverse.svg">SVG</a><a href="logos/png/avioweave-wordmark-reverse.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art light"><img src="logos/svg/avioweave-wordmark-positive.svg" alt="AvioWeave wordmark, positive" loading="lazy"></div>
+      <figcaption><b>Positive</b><span class="dl"><a href="logos/svg/avioweave-wordmark-positive.svg">SVG</a><a href="logos/png/avioweave-wordmark-positive.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art light"><img src="logos/svg/avioweave-wordmark-ink.svg" alt="AvioWeave wordmark, ink" loading="lazy"></div>
+      <figcaption><b>Ink</b><span class="dl"><a href="logos/svg/avioweave-wordmark-ink.svg">SVG</a><a href="logos/png/avioweave-wordmark-ink.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art" style="background:#031325 url(backgrounds/hangar.jpg) center/cover"><img src="logos/svg/avioweave-wordmark-white.svg" alt="AvioWeave wordmark, white" loading="lazy"></div>
+      <figcaption><b>White</b>On photos<span class="dl"><a href="logos/svg/avioweave-wordmark-white.svg">SVG</a><a href="logos/png/avioweave-wordmark-white.png">PNG</a></span></figcaption></figure>
+  </div>
+
+  <h3>Horizontal: trails, jet and wordmark</h3>
+  <div class="grid">
+    <figure><div class="art dark"><img src="logos/svg/avioweave-horizontal-reverse.svg" alt="AvioWeave horizontal logo, reverse" loading="lazy"></div>
+      <figcaption><b>Reverse</b><span class="dl"><a href="logos/svg/avioweave-horizontal-reverse.svg">SVG</a><a href="logos/png/avioweave-horizontal-reverse.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art light"><img src="logos/svg/avioweave-horizontal-positive.svg" alt="AvioWeave horizontal logo, positive" loading="lazy"></div>
+      <figcaption><b>Positive</b><span class="dl"><a href="logos/svg/avioweave-horizontal-positive.svg">SVG</a><a href="logos/png/avioweave-horizontal-positive.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art light"><img src="logos/svg/avioweave-horizontal-ink.svg" alt="AvioWeave horizontal logo, ink" loading="lazy"></div>
+      <figcaption><b>Ink</b><span class="dl"><a href="logos/svg/avioweave-horizontal-ink.svg">SVG</a><a href="logos/png/avioweave-horizontal-ink.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art abyss"><img src="logos/svg/avioweave-horizontal-white.svg" alt="AvioWeave horizontal logo, white" loading="lazy"></div>
+      <figcaption><b>White</b><span class="dl"><a href="logos/svg/avioweave-horizontal-white.svg">SVG</a><a href="logos/png/avioweave-horizontal-white.png">PNG</a></span></figcaption></figure>
+  </div>
+
+  <h3>Signature and feature artwork</h3>
+  <p>For wide banners and hero art when the name already appears nearby. Only the trails may run off the edge.</p>
+  <div class="grid">
+    <figure><div class="art dark"><img src="logos/svg/avioweave-signature-reverse.svg" alt="AvioWeave signature: jet and woven trails, reverse" loading="lazy"></div>
+      <figcaption><b>Signature, reverse</b><span class="dl"><a href="logos/svg/avioweave-signature-reverse.svg">SVG</a><a href="logos/png/avioweave-signature-reverse.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art light"><img src="logos/svg/avioweave-signature-positive.svg" alt="AvioWeave signature, positive" loading="lazy"></div>
+      <figcaption><b>Signature, positive</b><span class="dl"><a href="logos/svg/avioweave-signature-positive.svg">SVG</a><a href="logos/png/avioweave-signature-positive.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art light"><img src="logos/svg/avioweave-signature-ink.svg" alt="AvioWeave signature, ink" loading="lazy"></div>
+      <figcaption><b>Signature, ink</b><span class="dl"><a href="logos/svg/avioweave-signature-ink.svg">SVG</a><a href="logos/png/avioweave-signature-ink.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art abyss"><img src="logos/svg/avioweave-signature-white.svg" alt="AvioWeave signature, white" loading="lazy"></div>
+      <figcaption><b>Signature, white</b><span class="dl"><a href="logos/svg/avioweave-signature-white.svg">SVG</a><a href="logos/png/avioweave-signature-white.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art dark"><img src="logos/svg/avioweave-stacked-reverse.svg" alt="AvioWeave stacked logo" loading="lazy"></div>
+      <figcaption><b>Stacked</b>Square-ish spaces<span class="dl"><a href="logos/svg/avioweave-stacked-reverse.svg">SVG</a><a href="logos/png/avioweave-stacked-reverse.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art dark"><img src="logos/svg/avioweave-loop-reverse.svg" alt="AvioWeave loop: trails loop behind the jet" loading="lazy"></div>
+      <figcaption><b>Loop</b>Feature artwork<span class="dl"><a href="logos/svg/avioweave-loop-reverse.svg">SVG</a><a href="logos/png/avioweave-loop-reverse.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art dark"><img src="logos/svg/avioweave-trails.svg" alt="AvioWeave trails" loading="lazy"></div>
+      <figcaption><b>Trails</b>Decoration<span class="dl"><a href="logos/svg/avioweave-trails.svg">SVG</a><a href="logos/png/avioweave-trails.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art dark"><img src="logos/svg/avioweave-jet-white.svg" alt="AvioWeave jet" loading="lazy"></div>
+      <figcaption><b>Jet</b>White, on dark<span class="dl"><a href="logos/svg/avioweave-jet-white.svg">SVG</a><a href="logos/png/avioweave-jet-white.png">PNG</a></span></figcaption></figure>
+  </div>
+
+  <h3>Alternate symbol <span class="tag draft">not the icon</span></h3>
+  <p>The kit's own redrawing of the icon: a simpler, symmetrical jet and thinner ribbons. It is a different drawing
+  from Lewis's icon, so it is kept for reference only. Use the <a href="#icon">icon</a> for favicons and avatars.</p>
+  <div class="grid">
+    <figure><div class="art dark"><img src="logos/svg/avioweave-avatar.svg" alt="Kit redrawing of the AvioWeave icon on a square" loading="lazy"></div>
+      <figcaption><b>Avatar (kit drawing)</b><span class="dl"><a href="logos/svg/avioweave-avatar.svg">SVG</a><a href="logos/png/avioweave-avatar.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art dark"><img src="logos/svg/avioweave-symbol-reverse.svg" alt="Kit redrawing of the AvioWeave symbol, transparent" loading="lazy"></div>
+      <figcaption><b>Symbol (kit drawing)</b><span class="dl"><a href="logos/svg/avioweave-symbol-reverse.svg">SVG</a><a href="logos/png/avioweave-symbol-reverse.png">PNG</a></span></figcaption></figure>
+  </div>
+</section>
+
+<section id="space">
+  <h2>Clear space and size</h2>
+  <p>Keep at least half the height of the capital A clear on every side of a logo. The shaded band shows it on the
+  lockup. Keep the jet's angle and the wordmark's proportions; scale the whole file, never one part of it.</p>
+  <div class="space"><img src="logos/svg/avioweave-lockup-reverse.svg" alt="AvioWeave lockup with its clear space shaded around it"></div>
+  <table>
+    <thead><tr><th>Artwork</th><th>Smallest size</th><th>Below that, use</th></tr></thead>
+    <tbody>
+      <tr><td>Icon</td><td>16 px (favicon-16.png is hand-checked at that size)</td><td>Nothing smaller</td></tr>
+      <tr><td>Lockup</td><td>24 px tall (about 150 px wide)</td><td>The icon alone</td></tr>
+      <tr><td>Wordmark</td><td>96 px wide</td><td>The icon, or the name in plain text</td></tr>
+      <tr><td>Horizontal and signature</td><td>160 px wide (the trails get too thin)</td><td>The lockup</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="dos">
+  <h2>Do and don't</h2>
+  <div class="dd">
+    <figure class="yes"><div class="art dark"><img src="logos/svg/avioweave-wordmark-reverse.svg" alt="" width="200"></div><figcaption><b>Do</b>Use the reverse file on dark backgrounds</figcaption></figure>
+    <figure class="yes"><div class="art light"><img src="logos/svg/avioweave-wordmark-positive.svg" alt="" width="200"></div><figcaption><b>Do</b>Use the positive file on light backgrounds</figcaption></figure>
+    <figure class="no"><div class="art light"><img src="logos/svg/avioweave-wordmark-reverse.svg" alt="" width="200"></div><figcaption><b>Don't</b>Put the reverse file on a light background</figcaption></figure>
+    <figure class="no"><div class="art dark"><img src="logos/svg/avioweave-wordmark-reverse.svg" alt="" width="140" style="transform:scaleX(1.35)"></div><figcaption><b>Don't</b>Stretch or squash it</figcaption></figure>
+    <figure class="no"><div class="art dark"><img src="logos/svg/avioweave-wordmark-reverse.svg" alt="" width="200" style="filter:hue-rotate(150deg) saturate(2)"></div><figcaption><b>Don't</b>Recolor it</figcaption></figure>
+    <figure class="no"><div class="art dark"><img src="logos/svg/avioweave-wordmark-reverse.svg" alt="" width="200" style="filter:drop-shadow(4px 5px 0 #FFB653) drop-shadow(0 0 8px #00F2F2)"></div><figcaption><b>Don't</b>Add shadows, glows or outlines</figcaption></figure>
+    <figure class="no"><div class="art dark"><img src="logos/svg/avioweave-lockup-reverse.svg" alt="" width="200" style="transform:rotate(-12deg)"></div><figcaption><b>Don't</b>Rotate it or change the jet's angle</figcaption></figure>
+    <figure class="no"><div class="art dark"><span style="font:italic 400 30px Georgia,serif;color:#fff">Avio Weave</span></div><figcaption><b>Don't</b>Retype it, split it or change the capitals (Avio Weave, Avioweave, AVIOWEAVE)</figcaption></figure>
+  </div>
+</section>
+
+<section id="color">
+  <h2>Color</h2>
+  <p>Night-flight colors: white titles and Sky accents on Midnight, Abyss behind detailed imagery, Azure and Aqua for
+  the ribbons, routes and small highlights. Sun is light, not ink. Click a swatch to copy its hex value. Use sRGB.</p>
+  <div class="swatches" id="swatches"></div>
+  <h3>On light backgrounds</h3>
+  <p>Darker versions the positive logos use. Sky on light and Azure on light pass WCAG AA for text on white; Aqua on
+  light does not, so keep it for ribbons.</p>
+  <div class="swatches" id="swatches-light"></div>
+  <h3>Icon colors</h3>
+  <p>Sampled from Lewis's original icon artwork and slightly different from the palette. Use them only to match the
+  icon (for example a tile behind it). Whether to merge them with the palette is an open question for Lewis.</p>
+  <div class="swatches" id="swatches-icon"></div>
+  <p class="muted">Files: <a href="foundations/tokens.css">tokens.css</a> (CSS custom properties),
+  <a href="foundations/tokens.json">tokens.json</a> (design tokens), <a href="foundations/AvioWeave.gpl">AvioWeave.gpl</a>
+  (GIMP, Inkscape, Krita), <a href="foundations/AvioWeave.ase">AvioWeave.ase</a> (Adobe, the eight main colors).</p>
+</section>
+
+<section id="type">
+  <h2>Type</h2>
+  <p><b>Inter</b> in two weights: Bold for names and titles, Regular for text. The wordmark is outlined Inter Bold,
+  so headings set in Inter sit comfortably beside it.</p>
+  <p class="spec">Ground School</p>
+  <p class="spec r" style="font-size:1.6rem">From browser to cockpit. 0123456789</p>
+  <div class="scale">
+    <div><span>Social title, Bold 51 px</span><b style="font-size:51px;line-height:1.1">Radio Chatter</b></div>
+    <div><span>Social tagline, Bold 28 px</span><b style="font-size:28px;color:var(--aw-sky)">Hear the traffic around you</b></div>
+    <div><span>Page title, Bold 40 px</span><b style="font-size:40px">Throttle Quadrant</b></div>
+    <div><span>Section, Bold 28 px</span><b style="font-size:28px">Wiring the levers</b></div>
+    <div><span>Text, Regular 16 / 1.55</span><span style="flex:1;color:var(--text);font-size:16px">Read yokes, pedals and throttles straight from a web page, with no driver or desktop software.</span></div>
+    <div><span>Small, Regular 14 px</span><span style="flex:1;color:var(--aw-mist);font-size:14px">Tested on Chrome 131 with a real device.</span></div>
+  </div>
+<pre>&lt;link rel="stylesheet" href="https://avioweave.github.io/brand-kit/foundations/fonts.css"&gt;
+&lt;link rel="stylesheet" href="https://avioweave.github.io/brand-kit/foundations/tokens.css"&gt;
+body { font-family: var(--aw-font-family); background: var(--aw-midnight); color: var(--aw-white); }</pre>
+  <p class="muted">The font files here are Inter 4.001 subset to Latin as WOFF2 (about 19 KB each):
+  <a href="foundations/fonts/inter-400.woff2">Regular</a>, <a href="foundations/fonts/inter-700.woff2">Bold</a>.
+  Inter is by Rasmus Andersson under the <a href="foundations/fonts/OFL.txt">SIL Open Font License 1.1</a>; the full
+  family is at <a href="https://rsms.me/inter/">rsms.me/inter</a>. Copy the files into your project rather than
+  hotlinking when it has to work offline.</p>
+</section>
+
+<section id="backgrounds">
+  <h2>Backgrounds</h2>
+  <p>Three synthetic topographic patterns, each as a dark map and as transparent linework, plus a route overlay and two
+  illustrated plates. The contours are generated decoration, not map data. Lay a transparent contours file over a
+  backdrop at 25 to 45% opacity, add routes sparingly, and keep the darkest area behind the words.</p>
+  <div class="grid">
+    <figure><div class="art photo"><img src="backgrounds/map-ridge.svg" alt="Ridge: dark topographic map" loading="lazy"></div><figcaption><b>Map, ridge</b><span class="dl"><a href="backgrounds/map-ridge.svg">SVG</a><a href="backgrounds/map-ridge.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art photo"><img src="backgrounds/map-basin.svg" alt="Basin: dark topographic map" loading="lazy"></div><figcaption><b>Map, basin</b><span class="dl"><a href="backgrounds/map-basin.svg">SVG</a><a href="backgrounds/map-basin.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art photo"><img src="backgrounds/map-divide.svg" alt="Divide: dark topographic map" loading="lazy"></div><figcaption><b>Map, divide</b><span class="dl"><a href="backgrounds/map-divide.svg">SVG</a><a href="backgrounds/map-divide.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art photo check"><img src="backgrounds/contours-ridge.svg" alt="Ridge contour lines, transparent" loading="lazy"></div><figcaption><b>Contours, ridge</b>Transparent<span class="dl"><a href="backgrounds/contours-ridge.svg">SVG</a><a href="backgrounds/contours-ridge.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art photo check"><img src="backgrounds/contours-basin.svg" alt="Basin contour lines, transparent" loading="lazy"></div><figcaption><b>Contours, basin</b>Transparent<span class="dl"><a href="backgrounds/contours-basin.svg">SVG</a><a href="backgrounds/contours-basin.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art photo check"><img src="backgrounds/contours-divide.svg" alt="Divide contour lines, transparent" loading="lazy"></div><figcaption><b>Contours, divide</b>Transparent<span class="dl"><a href="backgrounds/contours-divide.svg">SVG</a><a href="backgrounds/contours-divide.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art photo check"><img src="backgrounds/routes.svg" alt="Dashed flight routes and waypoint crosses, transparent" loading="lazy"></div><figcaption><b>Routes</b>Transparent overlay<span class="dl"><a href="backgrounds/routes.svg">SVG</a><a href="backgrounds/routes.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art photo"><img src="backgrounds/hangar.jpg" alt="Studio light: a cyan glow on a dark reflective floor" loading="lazy"></div><figcaption><b>Studio light</b>Hardware on cyan rim light<span class="dl"><a href="backgrounds/hangar.jpg">JPG</a></span></figcaption></figure>
+    <figure><div class="art photo"><img src="backgrounds/valley.jpg" alt="Valley light: an illustrated river valley with an airstrip at sunset" loading="lazy"></div><figcaption><b>Valley light</b>Illustrated, not a real place<span class="dl"><a href="backgrounds/valley.jpg">JPG</a></span></figcaption></figure>
+  </div>
+</section>
+
+<section id="social">
+  <h2>Social previews</h2>
+  <p>Every repository gets a 1280 × 640 cover. Put the jet and trails above the name, align the title and tagline at
+  x = 48 with baselines at y = 369 and y = 420 (Inter Bold 51 and 28 px), keep the subject on the right with room
+  around it, and fade the background to navy under the text. Then shrink a copy to 320 × 160: the title should still
+  read and nothing important should be cropped. Shorten the words before shrinking the type.</p>
+  <div class="grid wide">
+    <figure><div class="art photo"><img src="templates/studio-proof.jpg" alt="Template proof: AvioWeave Flight Lab, a 3D jet on studio light" loading="lazy"></div><figcaption><b>Studio template</b>Hardware and objects</figcaption></figure>
+    <figure><div class="art photo"><img src="templates/landscape-proof.jpg" alt="Template proof: AvioWeave Terrain over the illustrated valley" loading="lazy"></div><figcaption><b>Landscape template</b>Scenery and world building</figcaption></figure>
+  </div>
+  <div class="btns">
+    <a class="btn" href="studio/">Open the social card studio</a>
+    <a class="btn" href="studio/marks.html">Open the 3D mark studio</a>
+    <a class="btn" href="https://github.com/avioweave/brand-kit/releases/tag/v0.1.0">Photoshop templates (release)</a>
+  </div>
+  <p class="muted" style="margin-top:12px">The studio pages run entirely in your browser (three.js, WebGL) and send
+  nothing anywhere. The existing covers for every library are on the <a href="https://avioweave.github.io/">home page</a>.</p>
+</section>
+
+<section id="three-d">
+  <h2>3D renders</h2>
+  <p>Dimensional versions for social art only. Use the flat files for headers, favicons and anything small. The 3D
+  wordmark is left out for now: its renderer fills in the notch of each "v".</p>
+  <div class="grid">
+    <figure><div class="art check"><img src="logos/3d/avioweave-3d-jet.png" alt="3D jet" loading="lazy"></div><figcaption><b>Jet</b><span class="dl"><a href="logos/3d/avioweave-3d-jet.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art check"><img src="logos/3d/avioweave-3d-signature.png" alt="3D signature" loading="lazy"></div><figcaption><b>Signature</b><span class="dl"><a href="logos/3d/avioweave-3d-signature.png">PNG</a></span></figcaption></figure>
+    <figure><div class="art check"><img src="logos/3d/avioweave-3d-loop.png" alt="3D loop" loading="lazy"></div><figcaption><b>Loop</b><span class="dl"><a href="logos/3d/avioweave-3d-loop.png">PNG</a></span></figcaption></figure>
+  </div>
+</section>
+
+<section id="use">
+  <h2>Using the marks</h2>
+  <p>The AvioWeave name, icon and logos identify Lewis Moten's AvioWeave projects. You may use them to refer to
+  AvioWeave (for example to link to a library, write about it, or show that your project works with it), as long as
+  you don't change them or suggest that Lewis endorses your work. They are not covered by the MIT license that applies
+  to the code, CSS and tokens in this repository. See <a href="https://github.com/avioweave/brand-kit/blob/main/TRADEMARKS.md">TRADEMARKS.md</a>.</p>
+  <p class="muted">Inter is © The Inter Project Authors (SIL OFL 1.1). The studio bundles three.js (MIT). The
+  backgrounds and illustrations were generated for AvioWeave and show no real places.</p>
+</section>
+
+<footer>AvioWeave brand kit v0.1.0 · <a href="https://github.com/avioweave/brand-kit">github.com/avioweave/brand-kit</a> ·
+<a href="https://avioweave.github.io/">All AvioWeave libraries</a></footer>
+</main>
+</div>
+<script>
+(() => {
+  const groups = {
+    'swatches': [['Midnight','#031325','Main background'],['Abyss','#010B19','Behind detailed imagery'],['Azure','#008FFF','Lower ribbon, routes'],['Sky','#00BEF2','Accent text, the Weave'],['Aqua','#00F2F2','Upper ribbon, highlights'],['White','#FFFFFF','Titles, the jet'],['Mist','#B8D4EA','Secondary text'],['Sun','#FFB653','Lighting accent only']],
+    'swatches-light': [['Azure on light','#0066C9','5.6:1 on white'],['Sky on light','#007CB0','4.7:1 on white'],['Aqua on light','#00ABBB','2.8:1, ribbons only']],
+    'swatches-icon': [['Icon navy','#000922','Icon background'],['Icon white','#FCFBFB','Jet'],['Icon blue','#0589F6','Lower ribbon'],['Icon cyan','#00F7FD','Upper ribbon']],
+  };
+  const rgb = h => [1,3,5].map(i => parseInt(h.slice(i,i+2),16)).join(', ');
+  for (const [id, list] of Object.entries(groups)) {
+    document.getElementById(id).innerHTML = list.map(([n,h,role]) =>
+      `<div class="sw"><button type="button" style="background:${h}" data-hex="${h}" aria-label="Copy ${n} ${h}"></button>` +
+      `<div><b>${n}</b><br><code>${h}</code> · <code>${rgb(h)}</code><br><span class="muted">${role}</span></div></div>`).join('');
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest('button[data-hex]'); if (!b) return;
+    navigator.clipboard?.writeText(b.dataset.hex).then(() => { b.dataset.copied = 'Copied'; setTimeout(() => { b.dataset.copied = ''; }, 1200); });
+  });
+})();
+</script>
+</body>
+</html>

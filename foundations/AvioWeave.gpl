@@ -1,0 +1,19 @@
+GIMP Palette
+Name: AvioWeave
+Columns: 4
+#
+  3  19  37	midnight
+  1  11  25	abyss
+  0 143 255	azure
+  0 190 242	sky
+  0 242 242	aqua
+255 255 255	white
+184 212 234	mist
+255 182  83	sun
+  0 102 201	azure-on-light
+  0 124 176	sky-on-light
+  0 171 187	aqua-on-light
+  0   9  34	icon navy
+252 251 251	icon white
+  5 137 246	icon blue
+  0 247 253	icon cyan

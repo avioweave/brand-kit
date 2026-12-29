@@ -1,0 +1,25 @@
+/* AvioWeave design tokens. Generated from tokens.json by scripts/build.mjs; edit tokens.json, not this file. */
+:root {
+  --aw-midnight: #031325;
+  --aw-abyss: #010B19;
+  --aw-azure: #008FFF;
+  --aw-sky: #00BEF2;
+  --aw-aqua: #00F2F2;
+  --aw-white: #FFFFFF;
+  --aw-mist: #B8D4EA;
+  --aw-sun: #FFB653;
+  --aw-azure-on-light: #0066C9;
+  --aw-sky-on-light: #007CB0;
+  --aw-aqua-on-light: #00ABBB;
+  --aw-icon-navy: #000922;
+  --aw-icon-white: #FCFBFB;
+  --aw-icon-blue: #0589F6;
+  --aw-icon-cyan: #00F7FD;
+  --aw-font-family: "Inter", Arial, sans-serif;
+  --aw-font-weight-regular: 400;
+  --aw-font-weight-bold: 700;
+  --aw-size-social-title: 51px;
+  --aw-size-social-tagline: 28px;
+  --aw-size-social-margin: 48px;
+  --aw-font: var(--aw-font-family);
+}
