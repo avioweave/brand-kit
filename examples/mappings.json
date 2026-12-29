@@ -1,0 +1,121 @@
+{
+  "ega-default": {
+    "Midnight": {
+      "from": "#031325",
+      "to": "#000000",
+      "step": "neutral"
+    },
+    "Avio": {
+      "from": "#FFFFFF",
+      "to": "#FFFFFF",
+      "step": "neutral"
+    },
+    "Weave": {
+      "from": "#00BEF2",
+      "to": "#00AAAA",
+      "step": "hue"
+    }
+  },
+  "ega-64": {
+    "Midnight": {
+      "from": "#031325",
+      "to": "#000000",
+      "step": "neutral"
+    },
+    "Avio": {
+      "from": "#FFFFFF",
+      "to": "#FFFFFF",
+      "step": "neutral"
+    },
+    "Weave": {
+      "from": "#00BEF2",
+      "to": "#00AAFF",
+      "step": "hue"
+    }
+  },
+  "lcd-4gray-positive": {
+    "Background": {
+      "from": "#FFFFFF",
+      "to": "#FFFFFF",
+      "step": "neutral"
+    },
+    "Avio": {
+      "from": "#031325",
+      "to": "#000000",
+      "step": "neutral"
+    },
+    "Weave": {
+      "from": "#007CB0",
+      "to": "#555555",
+      "step": "lightness"
+    }
+  },
+  "lcd-4gray-reverse": {
+    "Midnight": {
+      "from": "#031325",
+      "to": "#000000",
+      "step": "neutral"
+    },
+    "Avio": {
+      "from": "#FFFFFF",
+      "to": "#FFFFFF",
+      "step": "neutral"
+    },
+    "Weave": {
+      "from": "#00BEF2",
+      "to": "#AAAAAA",
+      "step": "lightness"
+    }
+  },
+  "epaper-bwr": {
+    "Background": {
+      "from": "#FFFFFF",
+      "to": "#FFFFFF",
+      "step": "neutral"
+    },
+    "Avio": {
+      "from": "#031325",
+      "to": "#000000",
+      "step": "neutral"
+    },
+    "Weave": {
+      "from": "#007CB0",
+      "to": "#000000",
+      "step": "lightness"
+    }
+  },
+  "epaper-bwy": {
+    "Background": {
+      "from": "#FFFFFF",
+      "to": "#FFFFFF",
+      "step": "neutral"
+    },
+    "Avio": {
+      "from": "#031325",
+      "to": "#000000",
+      "step": "neutral"
+    },
+    "Weave": {
+      "from": "#007CB0",
+      "to": "#000000",
+      "step": "lightness"
+    }
+  },
+  "epaper-6color": {
+    "Background": {
+      "from": "#FFFFFF",
+      "to": "#FFFFFF",
+      "step": "neutral"
+    },
+    "Avio": {
+      "from": "#031325",
+      "to": "#000000",
+      "step": "neutral"
+    },
+    "Weave": {
+      "from": "#007CB0",
+      "to": "#0000FF",
+      "step": "wide"
+    }
+  }
+}

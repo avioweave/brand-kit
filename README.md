@@ -13,7 +13,7 @@ All AvioWeave libraries: https://github.com/avioweave
 
 **Guidelines and downloads:** https://avioweave.github.io/brand-kit/
 
-> Version 0.2.0 is a draft waiting for Lewis's review. The icon is final and already in use; the logo lockups,
+> Version 0.2.1 is a draft waiting for Lewis's review. The icon is final and already in use; the logo lockups,
 > palette names, minimum sizes and the [trademark notice](TRADEMARKS.md) are proposals.
 
 ## What's inside
@@ -24,6 +24,7 @@ All AvioWeave libraries: https://github.com/avioweave
 | [`logos/svg/`](logos/svg/) | Vector masters: icon lockup, wordmark, horizontal, signature, stacked, loop, trails, jet. Reverse (dark backgrounds), positive (light), photo (white Avio and Sky Weave, for photos), ink and white (one color), and hard-edged limited-palette versions (`-pc16`, `-win16`, `-mono`). |
 | [`logos/png/`](logos/png/) | PNG exports of every SVG, 1600 px wide (icons 1024, jet 600), transparent. |
 | [`logos/3d/`](logos/3d/) | 3D renders for social art, on a reflective floor (`npm run render-3d` re-renders the wordmark, horizontal and chrome). |
+| [`examples/`](examples/) | Worked examples of the limited-color rule, at each display's own resolution: EGA 16 colors, a 4-gray LCD and e-paper (`npm run examples`). |
 | [`backgrounds/`](backgrounds/) | Three topographic patterns (dark map and transparent contours), a route overlay, and two illustrated plates. |
 | [`foundations/`](foundations/) | `tokens.json`, `tokens.css`, `fonts.css`, GIMP and Adobe swatches, Inter WOFF2 with its license. |
 | [`templates/`](templates/) | Proofs of the social preview templates (PSDs in the [release](https://github.com/avioweave/brand-kit/releases/tag/v0.1.0)). |
@@ -53,7 +54,10 @@ use [`avioweave-wordmark-photo`](logos/svg/avioweave-wordmark-photo.svg) or
 
 Don't recolor the logos. The only exception is a limited-color display (16 colors, text mode, a fixed-palette
 driver): pick the nearest palette color in the same hue family, so the light blue becomes blue `#0000FF`, never red.
-The [guidelines](https://avioweave.github.io/brand-kit/#limited) have the table and ready-made files.
+On e-paper with only black, white and red or yellow, never use the red or yellow for the blue: use the wordmark in
+solid black on white or white on black (hardware makers: choose a display that has blue). The
+[guidelines](https://avioweave.github.io/brand-kit/#limited) have the table, worked examples (EGA, a 4-gray LCD,
+e-paper) and ready-made files.
 
 (The previews on GitHub sit on whatever background your theme uses; the guidelines page shows each one on the right
 background.)
@@ -90,7 +94,8 @@ The PNG exports, `tokens.css` and `AvioWeave.gpl` are generated. After changing 
 ```sh
 npm install
 npm run build   # PNGs from the SVGs, tokens.css and AvioWeave.gpl from tokens.json
-npm run check   # every PNG matches its SVG, nothing is clipped, links resolve, repo stays under 15 MB
+npm run check   # every PNG matches its SVG, nothing is clipped, links resolve, repo stays under 15 MB, examples are current
+npm run examples  # examples/: the limited-color rule applied to EGA, a 4-gray LCD and e-paper
 npm run studio  # bundle studio/source.js (three.js) into studio/vendor/studio.js
 npm test        # headless Chromium on the GPU: letter counters stay open, mouse orbit works, the floor reflection is blurred
 npm run render-3d  # re-render logos/3d/avioweave-3d-{wordmark,horizontal,chrome,wordmark-social}.png

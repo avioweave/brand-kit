@@ -61,6 +61,10 @@ figure .art.scene{position:relative;padding:0;background:#031325 center/cover}
 figure .art.scene::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(1,16,34,.92) 0,rgba(2,19,37,.6) 55%,rgba(3,19,37,0) 100%)}
 figure .art.scene img{position:relative;width:72%;max-width:72%}
 figure .art.black{background:#000}
+figure .art.screen{aspect-ratio:auto;padding:14px}
+figure .art.screen img{width:100%;height:auto;max-height:none}
+img.px{image-rendering:pixelated}
+.dd figure .art.screen{height:auto}
 .pal{border-collapse:collapse}
 .pal code{white-space:nowrap}
 .chip{display:inline-block;width:18px;height:18px;border-radius:4px;vertical-align:-4px;margin-right:6px;border:1px solid #ffffff40}
@@ -100,7 +104,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.88rem}
 <div class="bar">
   <a class="home" href="https://avioweave.github.io/" title="AvioWeave: all libraries and apps"><img src="icons/avioweave-icon-rounded.svg" width="22" height="22" alt="AvioWeave"></a>
   <strong>Avio<span>Weave</span> brand kit</strong>
-  <span class="tag draft">v0.2.0 draft</span>
+  <span class="tag draft">v0.2.1 draft</span>
   <span class="sp"></span>
   <a class="gh" href="https://github.com/avioweave/brand-kit">Source on GitHub</a>
 </div>
@@ -125,10 +129,10 @@ footer{padding:36px 0;color:var(--muted);font-size:.88rem}
   <p class="lede">The AvioWeave icon, logos, colors, type and backgrounds, with the rules for using them across the
   <a href="https://avioweave.github.io/">AvioWeave family</a> of browser flight-sim libraries. Every file on this page
   links straight to its download.</p>
-  <p class="muted">This is a draft (v0.2.0) waiting for Lewis's review. The icon is final and already in use everywhere;
+  <p class="muted">This is a draft (v0.2.1) waiting for Lewis's review. The icon is final and already in use everywhere;
   the logo lockups, palette names and minimum sizes are proposals.</p>
   <div class="btns">
-    <a class="btn primary" href="https://github.com/avioweave/brand-kit/archive/refs/tags/v0.2.0.zip">Download the kit (ZIP)</a>
+    <a class="btn primary" href="https://github.com/avioweave/brand-kit/archive/refs/tags/v0.2.1.zip">Download the kit (ZIP)</a>
     <a class="btn" href="https://github.com/avioweave/brand-kit/releases/tag/v0.1.0">PSD templates and original PDF (v0.1.0 release)</a>
   </div>
 </header>
@@ -294,10 +298,14 @@ footer{padding:36px 0;color:var(--muted);font-size:.88rem}
   brand colors at all, such as a 16-color operating system, a text-mode screen or a display driver with a fixed
   palette. There, make a reasonable effort to choose the nearest color for each part: the light blue becomes blue
   (<code>#0000FF</code>), never red (<code>#FF0000</code>) or some other hue.</p>
+  <p><b>Colors may only change where the display can't show them.</b> If the screen can show the brand colors (or
+  lets you choose its palette, as EGA and VGA do), use them, or the closest colors it can choose.</p>
   <p>The rule, so everyone gets the same answer: for each brand color, keep only the palette colors in the same hue
   family (hue angle in CIE LCh within 45°; near-black, near-white and gray colors form one neutral family, so the
   navy counts as black), then take the one with the smallest CIEDE2000 difference. If two are within 1 unit, the
-  smaller hue difference wins. On a 2-color display, everything lighter than mid-gray (L* 50) is white and the rest is
+  smaller hue difference wins. If no color is within 45°, look within 90° (a light blue may become a pure blue). If
+  there is still none, use only the neutral colors, never another hue: on a gray display take the gray with the
+  nearest lightness (L*); on a 2-color display, everything lighter than mid-gray (L* 50) is white and the rest is
   black, which gives the one-color white logo on black. Draw with hard edges (no anti-aliasing) so every pixel stays a
   palette color.</p>
   <div style="overflow-x:auto"><table class="pal">
@@ -316,6 +324,66 @@ footer{padding:36px 0;color:var(--muted);font-size:.88rem}
   <p class="muted">The hue rule matters: by distance alone, the nearest Windows color to Azure and the icon blue is gray
   <code>#808080</code>. The Weave's Sky sits between blue and cyan and lands on cyan in both 16-color palettes, so it
   stays distinct from the white Avio and the black background.</p>
+  <h3 id="examples">Worked examples</h3>
+  <p>Each picture is the display's own pixels, drawn by <code>npm run examples</code>
+  (<a href="scripts/examples.mjs">scripts/examples.mjs</a>, which applies the rule above and writes
+  <a href="examples/mappings.json">examples/mappings.json</a>), enlarged without smoothing.</p>
+  <h3>EGA, 16 colors (640 × 350)</h3>
+  <p>EGA shows 16 colors at a time. With the default palette (the CGA colors) the Sky Weave becomes cyan. EGA can also
+  load its 16 palette entries from 64 colors, and then a program should pick the closer <code>#00AAFF</code>. EGA's
+  pixels are taller than wide on a 4:3 monitor (640 × 350), so the wordmark is drawn 27% shorter in pixels and looks
+  right on the screen.</p>
+  <div class="grid wide">
+    <figure><div class="art screen black"><img class="px" src="examples/ega-default.png" alt="EGA screen: white Avio and cyan Weave on black" style="aspect-ratio:4/3" loading="lazy"></div>
+      <figcaption><b>Default EGA palette</b>White Avio, cyan <code>#00AAAA</code> Weave on black</figcaption></figure>
+    <figure><div class="art screen black"><img class="px" src="examples/ega-64.png" alt="EGA screen: white Avio and light blue Weave on black" style="aspect-ratio:4/3" loading="lazy"></div>
+      <figcaption><b>EGA palette chosen from its 64 colors</b>White Avio, <code>#00AAFF</code> Weave on black</figcaption></figure>
+  </div>
+  <div style="overflow-x:auto"><table class="pal map">
+    <thead><tr><th>Part</th><th>Brand color</th><th>Default palette (CGA 16)</th><th>Chosen from EGA 64</th></tr></thead>
+    <tbody>
+      <tr><td>Background</td><td><span class="chip" style="background:#031325"></span>Midnight <code>#031325</code></td><td><span class="chip" style="background:#000000"></span>black <code>#000000</code></td><td><span class="chip" style="background:#000000"></span>black <code>#000000</code></td></tr>
+      <tr><td>Avio</td><td><span class="chip" style="background:#FFFFFF"></span>White <code>#FFFFFF</code></td><td><span class="chip" style="background:#FFFFFF"></span>white <code>#FFFFFF</code></td><td><span class="chip" style="background:#FFFFFF"></span>white <code>#FFFFFF</code></td></tr>
+      <tr><td>Weave</td><td><span class="chip" style="background:#00BEF2"></span>Sky <code>#00BEF2</code></td><td><span class="chip" style="background:#00AAAA"></span>cyan <code>#00AAAA</code> <span class="muted">(hue 43° away)</span></td><td><span class="chip" style="background:#00AAFF"></span>light blue <code>#00AAFF</code> <span class="muted">(hue 24° away)</span></td></tr>
+    </tbody>
+  </table></div>
+  <h3>LCD, 4 levels of gray (160 × 144)</h3>
+  <p>A gray display has no color of the Weave's hue, so each part takes the gray with the nearest lightness. The
+  Weave stays a separate shade from Avio and from the background, on a light screen (positive wordmark, top) and on a
+  dark one (reverse, bottom). A tinted LCD (green or blue gray) maps the same way, by lightness.</p>
+  <div class="grid wide">
+    <figure><div class="art screen check"><img class="px" src="examples/lcd-4gray.png" alt="4-gray LCD: black Avio and dark gray Weave on white above, white Avio and light gray Weave on black below" style="aspect-ratio:160/144;max-width:320px" loading="lazy"></div>
+      <figcaption><b>4-gray LCD</b>Positive (top) and reverse (bottom)</figcaption></figure>
+  </div>
+  <div style="overflow-x:auto"><table class="pal map">
+    <thead><tr><th>Part</th><th>Positive brand color</th><th>On the 4-gray LCD</th><th>Reverse brand color</th><th>On the 4-gray LCD</th></tr></thead>
+    <tbody>
+      <tr><td>Background</td><td><span class="chip" style="background:#FFFFFF"></span>White <code>#FFFFFF</code></td><td><span class="chip" style="background:#FFFFFF"></span>white <code>#FFFFFF</code></td><td><span class="chip" style="background:#031325"></span>Midnight <code>#031325</code></td><td><span class="chip" style="background:#000000"></span>black <code>#000000</code></td></tr>
+      <tr><td>Avio</td><td><span class="chip" style="background:#031325"></span>Midnight <code>#031325</code></td><td><span class="chip" style="background:#000000"></span>black <code>#000000</code></td><td><span class="chip" style="background:#FFFFFF"></span>White <code>#FFFFFF</code></td><td><span class="chip" style="background:#FFFFFF"></span>white <code>#FFFFFF</code></td></tr>
+      <tr><td>Weave</td><td><span class="chip" style="background:#007CB0"></span>Sky on light <code>#007CB0</code> <span class="muted">(L* 49)</span></td><td><span class="chip" style="background:#555555"></span>dark gray <code>#555555</code> <span class="muted">(L* 36)</span></td><td><span class="chip" style="background:#00BEF2"></span>Sky <code>#00BEF2</code> <span class="muted">(L* 72)</span></td><td><span class="chip" style="background:#AAAAAA"></span>light gray <code>#AAAAAA</code> <span class="muted">(L* 70)</span></td></tr>
+    </tbody>
+  </table></div>
+  <h3 id="epaper">E-paper: black, white and red or yellow</h3>
+  <p>Many e-paper panels show only black, white and red (or yellow). <b>Never use the red or yellow for the
+  blue</b>: they are different hues, and the Weave is always blue. Use the one-color wordmark, solid black on white
+  or white on black. <b>For hardware makers:</b> if the product should show the AvioWeave colors, choose a display
+  that has blue (a full-color screen, or a color e-paper panel with blue); otherwise use solid black on white or white
+  on black.</p>
+  <div class="dd">
+    <figure class="yes"><div class="art screen light"><img class="px" src="examples/epaper-black.png" alt="E-paper: the wordmark in solid black on white" style="aspect-ratio:296/128" loading="lazy"></div><figcaption><b>Do</b>Solid black on white</figcaption></figure>
+    <figure class="yes"><div class="art screen black"><img class="px" src="examples/epaper-white.png" alt="E-paper: the wordmark in solid white on black" style="aspect-ratio:296/128" loading="lazy"></div><figcaption><b>Do</b>Solid white on black</figcaption></figure>
+    <figure class="yes"><div class="art screen light"><img class="px" src="examples/epaper-6color.png" alt="Six-color e-paper: black Avio and blue Weave on white" style="aspect-ratio:296/128" loading="lazy"></div><figcaption><b>Do</b>Choose a panel with blue: on a six-color panel the Weave is its blue <code>#0000FF</code></figcaption></figure>
+    <figure class="no"><div class="art screen light"><img class="px" src="examples/epaper-red-dont.png" alt="" style="aspect-ratio:296/128" loading="lazy"></div><figcaption><b>Don't</b>Use the red for the Weave</figcaption></figure>
+    <figure class="no"><div class="art screen black"><img class="px" src="examples/epaper-yellow-dont.png" alt="" style="aspect-ratio:296/128" loading="lazy"></div><figcaption><b>Don't</b>Use the yellow for the Weave</figcaption></figure>
+  </div>
+  <div style="overflow-x:auto"><table class="pal map">
+    <thead><tr><th>Part</th><th>Brand color</th><th>Black, white, red (or yellow)</th><th>Six colors (adds green and blue)</th></tr></thead>
+    <tbody>
+      <tr><td>Background</td><td><span class="chip" style="background:#FFFFFF"></span>White <code>#FFFFFF</code></td><td><span class="chip" style="background:#FFFFFF"></span>white <code>#FFFFFF</code></td><td><span class="chip" style="background:#FFFFFF"></span>white <code>#FFFFFF</code></td></tr>
+      <tr><td>Avio</td><td><span class="chip" style="background:#031325"></span>Midnight <code>#031325</code></td><td><span class="chip" style="background:#000000"></span>black <code>#000000</code></td><td><span class="chip" style="background:#000000"></span>black <code>#000000</code></td></tr>
+      <tr><td>Weave</td><td><span class="chip" style="background:#007CB0"></span>Sky on light <code>#007CB0</code></td><td><span class="chip" style="background:#000000"></span>black <code>#000000</code> <span class="muted">(no blue; red and yellow are other hues, so neutral only: one-color wordmark)</span></td><td><span class="chip" style="background:#0000FF"></span>blue <code>#0000FF</code> <span class="muted">(hue 51° away)</span></td></tr>
+    </tbody>
+  </table></div>
   <h3>Ready-made limited-palette files</h3>
   <p>Hard-edged versions on a black screen, every pixel a palette color.</p>
   <div class="grid">
@@ -444,7 +512,7 @@ body { font-family: var(--aw-font-family); background: var(--aw-midnight); color
   backgrounds and illustrations were generated for AvioWeave and show no real places.</p>
 </section>
 
-<footer>AvioWeave brand kit v0.2.0 · <a href="https://github.com/avioweave/brand-kit">github.com/avioweave/brand-kit</a> ·
+<footer>AvioWeave brand kit v0.2.1 · <a href="https://github.com/avioweave/brand-kit">github.com/avioweave/brand-kit</a> ·
 <a href="https://avioweave.github.io/">All AvioWeave libraries</a></footer>
 </main>
 </div>

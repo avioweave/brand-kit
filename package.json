@@ -1,13 +1,14 @@
 {
   "name": "@avioweave/brand-kit",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "AvioWeave brand kit: icons, logos, colors, type and backgrounds.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node scripts/build.mjs --check",
+    "check": "node scripts/build.mjs --check && node scripts/examples.mjs --check",
+    "examples": "node scripts/examples.mjs",
     "studio": "esbuild studio/source.js --bundle --minify --format=iife --target=es2020 --legal-comments=none --banner:js=\"/* AvioWeave Studio. Built from studio/source.js; three.js (MIT, see THREE-LICENSE.txt). */\" --outfile=studio/vendor/studio.js",
     "test": "node tests/studio.test.mjs",
     "render-3d": "node scripts/render-3d.mjs"
