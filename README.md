@@ -13,14 +13,14 @@ All AvioWeave libraries: https://github.com/avioweave
 
 **Guidelines and downloads:** https://avioweave.github.io/brand-kit/
 
-> Version 0.1.0 is a draft waiting for Lewis's review. The icon is final and already in use; the logo lockups,
+> Version 0.1.1 is a draft waiting for Lewis's review. The icon is final and already in use; the logo lockups,
 > palette names, minimum sizes and the [trademark notice](TRADEMARKS.md) are proposals.
 
 ## What's inside
 
 | Folder | Contents |
 | --- | --- |
-| [`icons/`](icons/) | The AvioWeave icon (Lewis's artwork): SVG square, rounded and mark-only, `favicon.ico`, 16/32 px, apple-touch 180, 192/512, the topographic profile picture and the original artwork. The same files as `https://avioweave.github.io/brand/<file>`. |
+| [`icons/`](icons/) | The AvioWeave icon (Lewis's artwork): SVG square, rounded and mark-only, `favicon.ico`, 16/32 px, apple-touch 180, 192/512, the topographic profile picture and the original artwork. The same files as `https://avioweave.github.io/brand/<file>`. Not MIT: see [TRADEMARKS.md](TRADEMARKS.md). |
 | [`logos/svg/`](logos/svg/) | Vector masters: icon lockup, wordmark, horizontal, signature, stacked, loop, trails, jet. Reverse (dark backgrounds), positive (light), ink and white (one color). |
 | [`logos/png/`](logos/png/) | PNG exports of every SVG, 1600 px wide (icons 1024, jet 600), transparent. |
 | [`logos/3d/`](logos/3d/) | 3D renders for social art. |
@@ -92,6 +92,7 @@ previews of every library; [PROVENANCE.md](PROVENANCE.md) lists what was kept, f
 
 ## License
 
-Code, CSS, tokens and scripts: [MIT](LICENSE). The AvioWeave name, icon, logos and artwork: see
-[TRADEMARKS.md](TRADEMARKS.md) (use them to refer to AvioWeave; ask before using them for anything else). Inter:
-SIL Open Font License 1.1. three.js in the studio: MIT.
+Code, CSS, tokens and scripts: [MIT](LICENSE). The AvioWeave name, icons, logos and artwork are © Lewis Moten,
+not MIT: see [TRADEMARKS.md](TRADEMARKS.md) (use them unchanged to refer to AvioWeave; ask before using them for
+anything else). The same terms cover the icon set at https://avioweave.github.io/brand/ and the social preview and
+banner images of every AvioWeave repository. Inter: SIL Open Font License 1.1. three.js in the studio: MIT.

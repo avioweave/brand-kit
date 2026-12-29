@@ -1,22 +1,35 @@
-# AvioWeave name and logos
+# AvioWeave name, icons and logos
 
-> **Draft for Lewis's review.** This is the proposed wording; it takes effect when Lewis approves it.
+> **Draft for Lewis's review.** This is the proposed wording; it takes effect when Lewis approves it. Lewis
+> decided on 2026-12-29 that the icons and the social preview images follow these terms, not the MIT license.
 
 The AvioWeave name, the AvioWeave icon (the jet and woven ribbons), the wordmark, the logos and the artwork in
 `icons/`, `logos/`, `backgrounds/` and `templates/` are © Lewis Moten. All rights are reserved for the marks.
+
+The same terms cover:
+
+- **The icon set** published at https://avioweave.github.io/brand/ (the `brand/` folder of
+  [avioweave/avioweave.github.io](https://github.com/avioweave/avioweave.github.io)): the icon SVGs, favicons,
+  app icons, the topographic profile picture and the original artwork. They are the same files as `icons/` here.
+- **The social preview and banner images** of every AvioWeave repository: each repository's
+  `docs/social-preview*.jpg` (its GitHub social preview and README banner), the organization and home page preview
+  `brand/social-preview*.jpg` on avioweave.github.io, and copies of them on the home page (`img/`).
+
+These files sit in repositories whose code is MIT licensed, but the MIT license does not cover them.
 
 ## What you may do
 
 - Use the name and the unchanged logos **to refer to AvioWeave**: link to a library or demo, write or teach about
   it, list it in a directory, or say that your project works with or is built on an AvioWeave library.
 - Copy the icon files into a fork or a copy of an AvioWeave demo, so its favicon and home link keep working.
+- Show a repository's social preview image, unchanged, when you link to or write about that repository.
 - Use the colors, the design tokens and the CSS (they are MIT, see [LICENSE](LICENSE)).
 
 ## What needs permission
 
 - Using the name or logos for your own product, project, package or organization, or in a way that suggests Lewis
   made, sponsors or endorses something he did not.
-- Changing the logos (recoloring, redrawing, combining them with another mark) and presenting the result as
+- Changing the icons or logos (recoloring, redrawing, combining them with another mark) and presenting the result as
   AvioWeave.
 - Selling merchandise with the marks on it.
 
@@ -25,8 +38,8 @@ Ask by opening an issue in [avioweave/brand-kit](https://github.com/avioweave/br
 ## Code is separate
 
 Every AvioWeave code repository is MIT licensed. The MIT license gives you rights to the code; it does not give
-you rights to the AvioWeave name or logos. If you fork a library and change it substantially, please give your
-version its own name and icon.
+you rights to the AvioWeave name, icons, logos or social preview images. If you fork a library and change it
+substantially, please give your version its own name and icon.
 
 ## Third-party material
 

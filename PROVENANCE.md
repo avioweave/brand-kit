@@ -4,7 +4,9 @@
 
 1. **Lewis's icon set** (`icons/`): copied byte for byte from `~/files/avioweave-brand/`, the same files published at
    https://avioweave.github.io/brand/ (repository avioweave/avioweave.github.io, `brand/`). The SVGs were traced from
-   Lewis's own "Bold" artwork (`icons/avioweave-bold-512-original.png`).
+   Lewis's own "Bold" artwork (`icons/avioweave-bold-512-original.png`). The icons follow the logo terms in
+   [TRADEMARKS.md](TRADEMARKS.md), not the MIT license (Lewis's decision, 2026-12-29); so do the social preview
+   images of every AvioWeave repository, which the ZIP's covers (`06-Examples/`) were copies of.
 2. **AvioWeave Brand Kit v1**, a ZIP Lewis made with ChatGPT from the social previews it had drawn for each library
    (`AvioWeave-Brand-Kit-v1.zip`, 35,094,038 bytes, SHA-256
    `c5eb245966f55519f53b857168fcead2947addcd9696d6778e0a3ea8e83d3235`, received 2026-12-29). Everything else in this
@@ -31,7 +33,7 @@
 | `05-Foundations/` | `foundations/` | Colors moved into `tokens.json` (adds the light-background and icon colors); `tokens.css` and `AvioWeave.gpl` are generated from it. ASE copied. Inter subset to Latin WOFF2 (340 KB → 19 KB per weight), OFL kept. |
 | `06-Examples/` | (left out) | The 21 original covers already live in each library's repository and on the home page. |
 | `index.html` | (replaced) | Replaced by this repository's `index.html`. |
-| `AvioWeave-Brand-Guidelines.pdf` | (release asset) | 9.9 MB; its content is on the web page. Attached to the v0.1.0 release. |
+| `AvioWeave-Brand-Guidelines.pdf` | (release asset) | 9.9 MB, 9 pages; its content is on the web page. Attached to the v0.1.0 release only, as a snapshot of the ZIP. It names the ZIP's files (`aw-avatar.png`, `04-Studio/`), uses the ZIP's redrawn jet rather than Lewis's icon, and page 8 shows the broken 3D wordmark. |
 
 ## Review notes on the ZIP
 
