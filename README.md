@@ -20,7 +20,7 @@ All AvioWeave libraries: https://github.com/avioweave
 
 | Folder | Contents |
 | --- | --- |
-| [`icons/`](icons/) | The AvioWeave icon (Lewis's artwork): SVG square, rounded and mark-only, `favicon.ico`, 16/32 px, apple-touch 180, 192/512, the topographic profile picture and the original artwork. The same files as https://avioweave.github.io/brand/. |
+| [`icons/`](icons/) | The AvioWeave icon (Lewis's artwork): SVG square, rounded and mark-only, `favicon.ico`, 16/32 px, apple-touch 180, 192/512, the topographic profile picture and the original artwork. The same files as `https://avioweave.github.io/brand/<file>`. |
 | [`logos/svg/`](logos/svg/) | Vector masters: icon lockup, wordmark, horizontal, signature, stacked, loop, trails, jet. Reverse (dark backgrounds), positive (light), ink and white (one color). |
 | [`logos/png/`](logos/png/) | PNG exports of every SVG, 1600 px wide (icons 1024, jet 600), transparent. |
 | [`logos/3d/`](logos/3d/) | 3D renders for social art. |
