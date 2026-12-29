@@ -125,7 +125,7 @@ if (check) {
   }
   // Repository size (tracked files only, ignoring node_modules).
   let total = 0;
-  const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { if (['.git', 'node_modules'].includes(e.name)) continue; const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else total += fs.statSync(f).size; } };
+  const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { if (['.git', 'node_modules', 'screenshots'].includes(e.name)) continue; const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else total += fs.statSync(f).size; } };
   walk(root);
   console.log(`Repository files: ${(total / 1048576).toFixed(2)} MB`);
   if (total > 15 * 1048576) fail('repository is over the 15 MB budget');

@@ -5,8 +5,12 @@
   "avioweave-horizontal-reverse",
   "avioweave-horizontal-white",
   "avioweave-jet-white",
+  "avioweave-lockup-mono",
+  "avioweave-lockup-pc16",
+  "avioweave-lockup-photo",
   "avioweave-lockup-positive",
   "avioweave-lockup-reverse",
+  "avioweave-lockup-win16",
   "avioweave-loop-reverse",
   "avioweave-signature-ink",
   "avioweave-signature-positive",
@@ -16,7 +20,10 @@
   "avioweave-symbol-reverse",
   "avioweave-trails",
   "avioweave-wordmark-ink",
+  "avioweave-wordmark-pc16",
+  "avioweave-wordmark-photo",
   "avioweave-wordmark-positive",
   "avioweave-wordmark-reverse",
-  "avioweave-wordmark-white"
+  "avioweave-wordmark-white",
+  "avioweave-wordmark-win16"
 ]

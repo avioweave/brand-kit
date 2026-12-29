@@ -13,7 +13,7 @@ All AvioWeave libraries: https://github.com/avioweave
 
 **Guidelines and downloads:** https://avioweave.github.io/brand-kit/
 
-> Version 0.1.1 is a draft waiting for Lewis's review. The icon is final and already in use; the logo lockups,
+> Version 0.2.0 is a draft waiting for Lewis's review. The icon is final and already in use; the logo lockups,
 > palette names, minimum sizes and the [trademark notice](TRADEMARKS.md) are proposals.
 
 ## What's inside
@@ -21,13 +21,13 @@ All AvioWeave libraries: https://github.com/avioweave
 | Folder | Contents |
 | --- | --- |
 | [`icons/`](icons/) | The AvioWeave icon (Lewis's artwork): SVG square, rounded and mark-only, `favicon.ico`, 16/32 px, apple-touch 180, 192/512, the topographic profile picture and the original artwork. The same files as `https://avioweave.github.io/brand/<file>`. Not MIT: see [TRADEMARKS.md](TRADEMARKS.md). |
-| [`logos/svg/`](logos/svg/) | Vector masters: icon lockup, wordmark, horizontal, signature, stacked, loop, trails, jet. Reverse (dark backgrounds), positive (light), ink and white (one color). |
+| [`logos/svg/`](logos/svg/) | Vector masters: icon lockup, wordmark, horizontal, signature, stacked, loop, trails, jet. Reverse (dark backgrounds), positive (light), photo (white Avio and Sky Weave, for photos), ink and white (one color), and hard-edged limited-palette versions (`-pc16`, `-win16`, `-mono`). |
 | [`logos/png/`](logos/png/) | PNG exports of every SVG, 1600 px wide (icons 1024, jet 600), transparent. |
-| [`logos/3d/`](logos/3d/) | 3D renders for social art. |
+| [`logos/3d/`](logos/3d/) | 3D renders for social art, on a reflective floor (`npm run render-3d` re-renders the wordmark, horizontal and chrome). |
 | [`backgrounds/`](backgrounds/) | Three topographic patterns (dark map and transparent contours), a route overlay, and two illustrated plates. |
 | [`foundations/`](foundations/) | `tokens.json`, `tokens.css`, `fonts.css`, GIMP and Adobe swatches, Inter WOFF2 with its license. |
 | [`templates/`](templates/) | Proofs of the social preview templates (PSDs in the [release](https://github.com/avioweave/brand-kit/releases/tag/v0.1.0)). |
-| [`studio/`](studio/) | Browser tools for social cards and 3D marks: https://avioweave.github.io/brand-kit/studio/ |
+| [`studio/`](studio/) | Browser tools for social cards and 3D marks (three.js: mouse orbit, blurred floor reflection): https://avioweave.github.io/brand-kit/studio/. Source in `studio/source.js`, bundled by `npm run studio`. |
 
 ## The icon
 
@@ -46,6 +46,14 @@ icon as a small link to https://avioweave.github.io/. READMEs start with the ico
 | <img src="logos/png/avioweave-wordmark-reverse.png" width="300" alt="Wordmark, reverse"> | <img src="logos/png/avioweave-wordmark-positive.png" width="300" alt="Wordmark, positive"> |
 | <img src="logos/png/avioweave-horizontal-reverse.png" width="300" alt="Horizontal, reverse"> | <img src="logos/png/avioweave-horizontal-positive.png" width="300" alt="Horizontal, positive"> |
 | <img src="logos/png/avioweave-signature-reverse.png" width="300" alt="Signature, reverse"> | <img src="logos/png/avioweave-signature-positive.png" width="300" alt="Signature, positive"> |
+
+On photos and illustrations, "Avio" is white and "Weave" is Sky `#00BEF2`, as on every AvioWeave social preview:
+use [`avioweave-wordmark-photo`](logos/svg/avioweave-wordmark-photo.svg) or
+[`avioweave-lockup-photo`](logos/svg/avioweave-lockup-photo.svg) over a dark part of the picture.
+
+Don't recolor the logos. The only exception is a limited-color display (16 colors, text mode, a fixed-palette
+driver): pick the nearest palette color in the same hue family, so the light blue becomes blue `#0000FF`, never red.
+The [guidelines](https://avioweave.github.io/brand-kit/#limited) have the table and ready-made files.
 
 (The previews on GitHub sit on whatever background your theme uses; the guidelines page shows each one on the right
 background.)
@@ -83,7 +91,13 @@ The PNG exports, `tokens.css` and `AvioWeave.gpl` are generated. After changing 
 npm install
 npm run build   # PNGs from the SVGs, tokens.css and AvioWeave.gpl from tokens.json
 npm run check   # every PNG matches its SVG, nothing is clipped, links resolve, repo stays under 15 MB
+npm run studio  # bundle studio/source.js (three.js) into studio/vendor/studio.js
+npm test        # headless Chromium on the GPU: letter counters stay open, mouse orbit works, the floor reflection is blurred
+npm run render-3d  # re-render logos/3d/avioweave-3d-{wordmark,horizontal,chrome,wordmark-social}.png
 ```
+
+`npm test` and `npm run render-3d` need Playwright's Chromium (`npx playwright install chromium`); set
+`SWIFTSHADER=1` for `npm test` on a machine without a GPU. Screenshots go to `tests/screenshots/` (not committed).
 
 ## Where it came from
 

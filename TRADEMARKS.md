@@ -30,10 +30,18 @@ These files sit in repositories whose code is MIT licensed, but the MIT license 
 - Using the name or logos for your own product, project, package or organization, or in a way that suggests Lewis
   made, sponsors or endorses something he did not.
 - Changing the icons or logos (recoloring, redrawing, combining them with another mark) and presenting the result as
-  AvioWeave.
+  AvioWeave. The one exception is the limited-color rule below.
 - Selling merchandise with the marks on it.
 
 Ask by opening an issue in [avioweave/brand-kit](https://github.com/avioweave/brand-kit/issues).
+
+## Recoloring: only on limited-color displays
+
+Recoloring the wordmark, logos or icon is not allowed, except on a display that can't show the brand colors, such as
+a 16-color operating system, a text-mode screen or a display driver with a fixed palette. There, make a reasonable
+effort to choose the nearest color for each part and keep its hue: the light blue becomes blue (`#0000FF`), never red
+(`#FF0000`). The [guidelines](https://avioweave.github.io/brand-kit/#limited) give the rule, the mapping for the
+standard 16-color palettes and for 2 colors, and ready-made files.
 
 ## Code is separate
 
