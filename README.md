@@ -2,6 +2,9 @@
 
 # AvioWeave brand kit
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 <img src="logos/png/avioweave-lockup-reverse.png" width="480" alt="AvioWeave: the icon beside the wordmark">
 
 The AvioWeave icon, logos, colors, type and backgrounds in one place, with the rules for using them.
